@@ -12,7 +12,7 @@ jobs:
       - name: Checkout builder repo
         uses: actions/checkout@v4
         with:
-          repository: project-fluorite
+          repository: project-fluorite/builder
           ref: raw
           path: builder
           token: ${{ secrets.BUILDER_REPO_TOKEN }}
