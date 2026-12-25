@@ -15,7 +15,6 @@ jobs:
           repository: project-fluorite/builder
           ref: raw
           path: builder
-          token: ${{ secrets.BUILDER_REPO_TOKEN }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
